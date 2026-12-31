@@ -953,5 +953,10 @@
     "hours": 8,
     "minutes": 0,
     "study": 2
+  },
+  "2026-12-31": {
+    "hours": 2,
+    "minutes": 0,
+    "study": 0
   }
 }
